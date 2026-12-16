@@ -1,6 +1,5 @@
 # semanticprior
 
-R package to convert semantic similarity matrices to parameters for the Bernoulli structure prior and pairwise normal prior for Bayesian graphical models (in development)
 
 To do:
 
